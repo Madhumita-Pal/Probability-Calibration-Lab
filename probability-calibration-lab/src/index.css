@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Syne", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@layer base {
+  :root {
+    --bg: #111113;
+    --surface: #18181b;
+    --ink: #f2efeb;
+    --accent: #ff4d00;
+    --teal: #14b8a6;
+    --amber: #f59e0b;
+    --ink-faint: rgba(242, 239, 235, 0.12);
+    --ink-muted: rgba(242, 239, 235, 0.65);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--bg);
+    color: var(--ink);
+    background-image: radial-gradient(rgba(242, 239, 235, 0.08) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+
+  h1, h2 {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom crisp scrollbars for the 3-column workbench */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111113;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(242, 239, 235, 0.18);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(242, 239, 235, 0.35);
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Probability Calibration Lab",
+  "description": "Interactive machine learning workbench for training classifiers, applying Platt scaling and isotonic regression, evaluating reliability diagrams and ECE, and analyzing risk-calibrated decisions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
